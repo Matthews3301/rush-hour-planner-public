@@ -1,0 +1,19 @@
+{
+  "name": "rush-hour-planner",
+  "owner": {
+    "name": "Rush Hour Planner",
+    "url": "https://rushhourplanner.com"
+  },
+  "metadata": {
+    "description": "Rush Hour Planner (rushhourplanner.com) for Claude Code: the remote MCP server and the rush-hour-timing skill."
+  },
+  "plugins": [
+    {
+      "name": "rush-hour-planner",
+      "source": "./",
+      "description": "Best time to leave for a drive in the US, UK or Canada. No account.",
+      "homepage": "https://rushhourplanner.com/for-agents",
+      "category": "travel"
+    }
+  ]
+}

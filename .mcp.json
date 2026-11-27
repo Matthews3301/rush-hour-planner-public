@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rush-hour-planner": {
+      "type": "http",
+      "url": "https://rushhourplanner.com/mcp"
+    }
+  }
+}

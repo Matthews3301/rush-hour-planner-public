@@ -1,0 +1,12 @@
+{
+  "name": "rush-hour-planner",
+  "version": "1.0.0",
+  "description": "Find the best time to leave for a drive in the US, UK or Canada, for today, tomorrow, or a chosen day up to 7 days ahead. No account.",
+  "author": {
+    "name": "Rush Hour Planner",
+    "url": "https://rushhourplanner.com"
+  },
+  "homepage": "https://rushhourplanner.com/for-agents",
+  "license": "MIT",
+  "keywords": ["traffic", "drive time", "commute", "road trip", "departure time", "mcp"]
+}
